@@ -4,7 +4,7 @@ import { RiGithubLine, RiLinkedinBoxLine } from "react-icons/ri";
 
 export default function Hero() {
     return (
-        <div className="h-screen flex justify-center items-center">
+        <div className="h-screen flex justify-center items-center mx-2">
             <div className="glass-effect flex flex-col md:flex-row-reverse items-center justify-center px-5 py-5">
                 <div className="relative md:w-[250px] md:h-[250px] w-[150px] h-[150px]">
                     <Image fill className="rounded-full object-cover" sizes="250px" src={"/portrait.jpg"} alt={""} />
