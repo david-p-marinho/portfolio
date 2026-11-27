@@ -3,7 +3,8 @@
         "id": 0,
         "title": "Perclima",
         "resume": "Sistema de CRM (Customer Relationship Management) para a empresa perclima refrigeração",
-        "info": "Sistema de CRM (Customer Relationship Management) para a empresa perclima refrigeração e seus clientes, focado em tornar mais prático e rápido a solicitação de serviços de manutenção ou instalação de ar condicionados. \n \nNo site, o cliente cria a sua conta e tem acesso ao dashboard onde pode visualizar  e adicionar suas residências, suas máquinas além de poder solicitar e acompanhar os serviços tudo dentro do sistema. \n \nPara construir esse site, foi utilizado: ReactJS com NextJS, tailwind e o firebase como banco de dados e autenticador de usuário",
+        "info": "Sistema de CRM desenvolvido para a Perclima Refrigeração, permitindo que clientes gerenciem suas residências e aparelhos de ar-condicionado, solicitem serviços de instalação e manutenção e acompanhem seus atendimentos por meio de um dashboard.",
+        "contribution": "Criação e desenvolvimento da interface e funçoes",
         "imgs": ["/projeto1.webp", "/project1-1.webp", "/projeto1m.webp"],
         "tags": [
             6, 4, 3, 8
@@ -27,7 +28,8 @@
         "id": 1,
         "title": "Swarm79",
         "resume": "O website da equipe de pesquisa e competição de drone, Swarm79",
-        "info": "O website da equipe de pesquisa e competição de drone, Swarm79 foi idealizado para ser um site com uma interface moderna, que refletisse a estética da equipe. Eu fiquei na área de desenvolvimento do site, mas também ajudei a equipe de design e prototipação \n \nUm dos principais focos foi a facilidade de adicionar e editar informações. A ideia era que qualquer integrante da equipe pudesse editar facilmente os textos sem precisar de muito conhecimento em programação. Para isso, foi necessário componentizar várias áreas do site e tornar-los automatizados para se adaptarem a mudanças.",
+        "info": "Website desenvolvido para a equipe de pesquisa e competição de drones Swarm79, com uma interface moderna alinhada à identidade visual do grupo. Além do desenvolvimento, participei das etapas de design e prototipação. \n \nO projeto priorizou a facilidade de atualização do conteúdo, com componentes reutilizáveis e automatizados que permitem aos integrantes editar informações e textos sem precisar de conhecimentos avançados em programação.",
+        "contribution": "Criação e desenvolvimento da interface",
         "imgs": ["/projeto2-1.webp", "/projeto2-2.webp"],
         "tags": [
             6, 4, 3
@@ -53,6 +55,7 @@
         "title": "JJ Energy",
         "resume": "CRM para gerenciar clientes de uma empresa de energia solar",
         "info": "Caso de estudo de um sistema CRM para gerenciamento de clientes de uma empresa fictícia de fornecimento de energia solar. O foco do projeto era tornar facil a identificação e alteração de informações sobre o consumo mensal dos clientes. \n \nPara isso, o APP possui sistemas de CRUD (Create, Read, Update e Delete) de clientes, de usinas e de dados de consumo. Tudo isso é integrado com o firebase permitindo o uso do app em qualquer lugar",
+        "contribution": "Criação e desenvolvimento da interface",
         "imgs": ["/projeto3.jpg", "/projeto3-1.jpg", "/projeto3m.jpg"],
         "tags": [
             5, 3, 8

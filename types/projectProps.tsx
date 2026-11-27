@@ -3,6 +3,7 @@ export default interface ProjectProps {
     title: string
     resume: string
     info: string
+    contribution: string
     imgs: string[]
     tags: number[]
     links: Array<{

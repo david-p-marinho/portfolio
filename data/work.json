@@ -1,17 +1,17 @@
 [
     {
-        "title": "Desenvolvimento Web",
+        "title": "Desenvolvimento Front-end",
         "icon": "web",
-        "resume": "Lorem ipsum, dolor sit amet consectetur adipisicing elit."
+        "resume": "interfaces responsivas, aplicações web e componentes reutilizáveis."
     },
     {
         "title": "Desenvolvimento Mobile",
         "icon": "mobile",
-        "resume": "Lorem ipsum, dolor sit amet consectetur adipisicing elit."
+        "resume": "aplicações multiplataforma com React Native."
     },
     {
-        "title": "Designer UX/UI",
+        "title": "Integração de serviços",
         "icon": "design",
-        "resume": "Lorem ipsum, dolor sit amet consectetur adipisicing elit."
+        "resume": "autenticação, APIs, Firebase e gerenciamento de dados."
     }
 ]

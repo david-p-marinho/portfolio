@@ -16,6 +16,10 @@ export default function ProjectDesktop({ activeProject, techList }: { activeProj
                                 <h2 className="text-5xl font-bold leading-tight text-[#189CC9]">{activeProject.title}</h2>
                             </div>
                             <p className="mt-4 text-white max-w-lg text-md whitespace-pre-line">{activeProject.info}</p>
+                            <div className="flex items-center mt-15 gap-2">
+                                <p className="text-[#52B8E3] max-w-lg text-lg font-bold whitespace-pre-line">Contribuição:</p>
+                                <span className="text-white max-w-lg text-md whitespace-pre-line">{activeProject.contribution}</span>
+                            </div>
 
                             {
                                 techList && (
