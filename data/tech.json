@@ -42,11 +42,11 @@
     {
         "logo": "firebase",
         "name": "FireBase",
-        "color": "#F76E5F"
+        "color": "#d62b00"
     },
     {
         "logo": "angular",
         "name": "Angular",
-        "color": "#F76E5F"
+        "color": "#ce24c2"
     }
 ]

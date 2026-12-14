@@ -6,7 +6,7 @@ export default function Tech() {
         <div className="w-full h-screen py-10 flex flex-col items-center gap-4">
             <h2 className="subtitle">03 / Tecnologias que uso</h2>
 
-            <TechList/>
+            <TechList />
         </div>
     )
 }
