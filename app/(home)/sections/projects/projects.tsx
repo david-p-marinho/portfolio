@@ -5,6 +5,7 @@ import TechProps from "@/types/techProps";
 import getTech from "@/utils/getTech";
 import ProjectDesktop from "./variants/projectDesktop";
 import ProjectSelector from "./component/projectSelector";
+import ProjectMobile from "./variants/projectMobile";
 
 export default function Projects() {
     const [projects, setProjects] = useState<ProjectProps[]>([]);
@@ -33,7 +34,7 @@ export default function Projects() {
         <div className="flex flex-col w-full gap-4 px-5 items-center h-fit py-10 relative">
             <h2 className="subtitle">01 / PORTFÓLIO</h2>
 
-            <div className="glass-effect w-full justify-between items-center">
+            <div className="glass-effect w-full justify-between items-center hidden md:block">
                 <ul className="w-full">
                     {
                         activeProject != null && (
@@ -47,6 +48,10 @@ export default function Projects() {
                 <div className="flex justify-center">
                     <ProjectSelector projects={projects} setActiveProject={setActiveProject} activeProject={activeProject}/>
                 </div>
+            </div>
+
+            <div className="md:hidden">
+                <ProjectMobile projectList={projects} techList={techList}/>
             </div>
         </div>
     );

@@ -21,7 +21,7 @@ export default function Works() {
         <div className="w-full h-screen py-10 flex flex-col items-center gap-4">
             <h2 className="subtitle">02 / Areas de Trabalho</h2>
 
-            <div className="flex gap-4">
+            <div className="flex gap-4 hidden">
                 {
                     workList && workList.map((work, index) => (
                         <Card key={index} title={work.title} icon={work.icon} resume={work.resume} />

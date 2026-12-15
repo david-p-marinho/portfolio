@@ -10,7 +10,7 @@ export default function TechCards({logo, name, color}: TechProps) {
 
     return(
         <div style={{'--main-color': color} as React.CSSProperties} className="group flex flex-col justify-between items-center" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} >
-            <div className="flex justify-center items-center w-[100px] h-[100px]">
+            <div className="flex justify-center items-center w-25 h-25">
                 <PlanetIcon variant={hovered? "fill":"line"} color="var(--main-color)" size={120}/>
                 <LogoIcon style={{'--active-color': color == "#ffffff" ? "#000000": "#ffffff"} as React.CSSProperties} className="w-[30px] h-[30px] z-10 text-[var(--main-color)] group-hover:text-[var(--active-color)] transition-colors"/>
             </div>
