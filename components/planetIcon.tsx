@@ -1,23 +1,21 @@
 interface PlanetIconProps {
     variant?: "line" | "fill";
     color?: string;
-    size?: number;
 }
 
 export function PlanetIcon({
     variant = "line",
     color = "currentColor",
-    size = 24,
 }: PlanetIconProps) {
     const isFill = variant === "fill";
 
     return (
         <svg
-            className="absolute"
+            className="absolute w-[80px] h-[80px] md:h-[120px] md:w-[120px]"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
-            width={size}
-            height={size}
+            width={120}
+            height={120}
             color={color}
         >
             {/* Anel */}
