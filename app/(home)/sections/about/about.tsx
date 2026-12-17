@@ -10,7 +10,7 @@ export default function About() {
                     
                     <Image className="rounded-md z-10" width={440} height={565} src={"/about2.png"} alt={""} />
                 </div>
-                <div className="w-full mx-3 md:w-[40dvw] glass-effect text-white flex flex-col items-center hidden">
+                <div className="w-full mx-3 md:w-[40dvw] glass-effect text-white flex flex-col items-center">
                     <Info />
                 </div>
             </div>
